@@ -5,18 +5,14 @@ namespace MizuMod;
 
 public class JobDriver_DrawFromWaterPool : JobDriver_DrawWater
 {
-    private UndergroundWaterPool poolInt;
-
-    private MapComponent_ShallowWaterGrid waterGridInt;
-
     private UndergroundWaterPool Pool
     {
         get
         {
-            poolInt ??= WaterGrid.GetPool(
+            field ??= WaterGrid.GetPool(
                 TargetThingA.Map.cellIndices.CellToIndex(job.GetTarget(BillGiverInd).Thing.Position));
 
-            return poolInt;
+            return field;
         }
     }
 
@@ -24,9 +20,9 @@ public class JobDriver_DrawFromWaterPool : JobDriver_DrawWater
     {
         get
         {
-            waterGridInt ??= TargetThingA.Map.GetComponent<MapComponent_ShallowWaterGrid>();
+            field ??= TargetThingA.Map.GetComponent<MapComponent_ShallowWaterGrid>();
 
-            return waterGridInt;
+            return field;
         }
     }
 

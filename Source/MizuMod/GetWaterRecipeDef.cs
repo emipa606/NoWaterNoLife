@@ -5,7 +5,6 @@ namespace MizuMod;
 
 public class GetWaterRecipeDef : RecipeDef
 {
-    // public float needWaterVolume = 1.0f;
     public int getItemCount = 1;
 
     public List<WaterTerrainType> needWaterTerrainTypes = null;

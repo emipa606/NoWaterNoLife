@@ -34,27 +34,25 @@ public class JobDriver_Nurse : JobDriver
 
         // 死んだりいなくなったりしたら失敗
         this.FailOnDespawnedNullOrForbidden(PatientInd);
-        this.FailOn(
-            () =>
+        this.FailOn(() =>
+        {
+            // 寝ていない状態になったら失敗
+            if (!WorkGiver_Tend.GoodLayingStatusForTend(Patient, pawn))
             {
-                // 寝ていない状態になったら失敗
-                if (!WorkGiver_Tend.GoodLayingStatusForTend(Patient, pawn))
-                {
-                    return true;
-                }
+                return true;
+            }
 
-                // 看護師と患者が同一人物だったら失敗
-                return pawn == Patient;
-            });
+            // 看護師と患者が同一人物だったら失敗
+            return pawn == Patient;
+        });
 
         // 精神崩壊状態次第で失敗とする
         this.FailOnAggroMentalState(PatientInd);
-        AddEndCondition(
-            () => Patient.health.hediffSet.GetFirstHediffOfDef(MizuDef.Hediff_Nursed) == null
-                ? JobCondition.Ongoing
-                :
-                // 既に看病されていたら終了
-                JobCondition.Succeeded);
+        AddEndCondition(() => Patient.health.hediffSet.GetFirstHediffOfDef(MizuDef.Hediff_Nursed) == null
+            ? JobCondition.Ongoing
+            :
+            // 既に看病されていたら終了
+            JobCondition.Succeeded);
 
         // ツールまで移動
         yield return Toils_Goto.GotoThing(ToolInd, PathEndMode.Touch).FailOnDespawnedNullOrForbidden(ToolInd);

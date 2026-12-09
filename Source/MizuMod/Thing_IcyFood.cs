@@ -4,7 +4,7 @@ namespace MizuMod;
 
 public class Thing_IcyFood : ThingWithComps
 {
-    public const float BorderTemperature = 30f;
+    private const float BorderTemperature = 30f;
 
     protected override void PostIngested(Pawn ingester)
     {

@@ -32,7 +32,7 @@ public class GSForDebug
 
     public readonly float waterPoolVolumeRate = 1.0f;
 
-    public FloatRange resetBaseRegenRateRangeForDeep = new FloatRange(40.0f, 80.0f);
+    public FloatRange resetBaseRegenRateRangeForDeep = new(40.0f, 80.0f);
 
-    public FloatRange resetBaseRegenRateRangeForShallow = new FloatRange(10.0f, 20.0f);
+    public FloatRange resetBaseRegenRateRangeForShallow = new(10.0f, 20.0f);
 }

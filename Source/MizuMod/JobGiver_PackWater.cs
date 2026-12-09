@@ -7,7 +7,7 @@ namespace MizuMod;
 
 public class JobGiver_PackWater : ThinkNode_JobGiver
 {
-    public const WaterPreferability MinWaterPreferability = WaterPreferability.SeaWater;
+    private const WaterPreferability MinWaterPreferability = WaterPreferability.SeaWater;
 
     private const int ContinuousPackIntervalTick = 150;
 

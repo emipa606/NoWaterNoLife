@@ -16,7 +16,7 @@ internal class Thing_Ingested
 
         for (var i = 0; i < codes.Count; i++)
         {
-            if (codes[i].opcode != OpCodes.Callvirt || !codes[i].operand.ToString().Contains("PostIngested"))
+            if (codes[i].opcode != OpCodes.Callvirt || !codes[i].operand.ToString()!.Contains("PostIngested"))
             {
                 continue;
             }

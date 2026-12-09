@@ -4,21 +4,19 @@ namespace MizuMod;
 
 public class PlaceWorker_UndergroundShallowWater : PlaceWorker_UndergroundWater
 {
-    private MapComponent_WaterGrid waterGrid;
-
-    public override MapComponent_WaterGrid WaterGrid
+    protected override MapComponent_WaterGrid WaterGrid
     {
         get
         {
-            if (waterGrid != null)
+            if (field != null)
             {
-                return waterGrid;
+                return field;
             }
 
             var visibleMap = Find.CurrentMap;
-            waterGrid = visibleMap.GetComponent<MapComponent_ShallowWaterGrid>();
+            field = visibleMap.GetComponent<MapComponent_ShallowWaterGrid>();
 
-            return waterGrid;
+            return field;
         }
     }
 }

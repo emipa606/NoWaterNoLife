@@ -14,11 +14,11 @@ public class CompWaterNetOutput : CompWaterNet
 
     public override bool IsActivated => base.IsActivated && (!HasTank || !TankIsEmpty);
 
-    public float OutputWaterFlow { get; set; }
+    public float OutputWaterFlow { get; private set; }
 
-    public WaterType OutputWaterType { get; set; }
+    public WaterType OutputWaterType { get; private set; }
 
-    public new CompProperties_WaterNetOutput Props => (CompProperties_WaterNetOutput)props;
+    private new CompProperties_WaterNetOutput Props => (CompProperties_WaterNetOutput)props;
 
     protected virtual WaterType ForceOutputWaterType => Props.forceOutputWaterType;
 
@@ -56,7 +56,7 @@ public class CompWaterNetOutput : CompWaterNet
         UpdateOutputWaterStatus();
     }
 
-    public void UpdateOutputWaterStatus()
+    private void UpdateOutputWaterStatus()
     {
         if (!IsActivated)
         {

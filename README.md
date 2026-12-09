@@ -12,6 +12,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2024595829
 - Added a patch for Alpha Animals for non-drinking animals
 - Added polish translation, thanks BLyy!
 - Added industrial versions of the two water-filters with 10x the throughput
+- For more features, please check out [No Water, No Life - Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3779872340) by Pluto
 
 - This info was a part of the original mod but was removed by the previous mod author for some reason: ”This mod should NOT be applied to saved games, it is best to start with a new game. This mod cannot be removed form a savegame.”
 
@@ -74,4 +75,4 @@ This workshop post was intended to get a working 1.1 version of this mod. Eventu
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/NoWaterNoLife?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2387857358) | tags: survival
+[![Image](https://img.shields.io/github/v/release/emipa606/NoWaterNoLife?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2387857358) | survival

@@ -7,12 +7,12 @@ namespace MizuMod;
 
 public class UndergroundWaterPool(MapComponent_WaterGrid waterGrid) : IExposable
 {
+    public int ID;
     private float baseRegenRate;
 
     private float currentWaterVolume;
 
     private bool debugFlag = true;
-    public int ID;
 
     private int lastMaterialIndex = UndergroundWaterMaterials.MaterialCount;
 

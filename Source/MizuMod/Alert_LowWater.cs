@@ -42,7 +42,7 @@ public class Alert_LowWater : Alert
         return MapWithLowWater() != null;
     }
 
-    private Map MapWithLowWater()
+    private static Map MapWithLowWater()
     {
         var maps = Find.Maps;
         foreach (var map in maps)

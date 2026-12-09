@@ -388,12 +388,7 @@ public static class MizuUtility
         }
 
         var comp = t.TryGetComp<CompWaterSource>();
-        if (comp == null)
-        {
-            return thoughtList;
-        }
-
-        if (!comp.IsWaterSource)
+        if (comp is not { IsWaterSource: true })
         {
             return thoughtList;
         }

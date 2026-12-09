@@ -193,7 +193,7 @@ public class CompLatentHeat : ThingComp
         return compRotThis?.RotProgress ?? hiddenRotProgress;
     }
 
-    private void SetRotProgress(Thing thing, float rotProgress)
+    private static void SetRotProgress(Thing thing, float rotProgress)
     {
         var compRotChanged = thing.TryGetComp<CompRottable>();
         if (compRotChanged != null)
@@ -207,12 +207,9 @@ public class CompLatentHeat : ThingComp
             // 腐敗度を持たない
             // →潜熱を持つかチェック
             var compLatentHeatChanged = thing.TryGetComp<CompLatentHeat>();
-            if (compLatentHeatChanged != null)
-            {
-                // 潜熱を持っている
-                // →腐敗度を隠し腐敗度として設定(水→氷の変化時はここに入るはず)
-                compLatentHeatChanged.HiddenRotProgress = rotProgress;
-            }
+            // 潜熱を持っている
+            // →腐敗度を隠し腐敗度として設定(水→氷の変化時はここに入るはず)
+            compLatentHeatChanged?.HiddenRotProgress = rotProgress;
         }
 
         // 腐敗度も潜熱も持っていないなら、設定したかった腐敗進行値は捨てる

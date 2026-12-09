@@ -8,15 +8,14 @@ namespace MizuMod;
 public abstract class JobDriver_DrawWater : JobDriver_DoBill
 {
     private readonly Action finishAction = () => { };
-    private DefExtension_WaterRecipe extInt;
 
     protected DefExtension_WaterRecipe Ext
     {
         get
         {
-            extInt ??= job.bill.recipe.GetModExtension<DefExtension_WaterRecipe>();
+            field ??= job.bill.recipe.GetModExtension<DefExtension_WaterRecipe>();
 
-            return extInt;
+            return field;
         }
     }
 

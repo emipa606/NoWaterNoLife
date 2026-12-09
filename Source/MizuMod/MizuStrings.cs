@@ -40,12 +40,12 @@ public static class MizuStrings
     public static readonly string InspectStoredWaterPool = "MizuStoredWaterPool";
     public static readonly string InspectWaterTankDraining = "MizuDraining";
 
-    public static readonly string InspectWaterTypeNo = "MizuWaterTypeNo";
-    public static readonly string InspectWaterTypeClear = "MizuWaterTypeClear";
-    public static readonly string InspectWaterTypeNormal = "MizuWaterTypeNormal";
-    public static readonly string InspectWaterTypeRaw = "MizuWaterTypeRaw";
-    public static readonly string InspectWaterTypeMud = "MizuWaterTypeMud";
-    public static readonly string InspectWaterTypeSea = "MizuWaterTypeSea";
+    private static readonly string InspectWaterTypeNo = "MizuWaterTypeNo";
+    private static readonly string InspectWaterTypeClear = "MizuWaterTypeClear";
+    private static readonly string InspectWaterTypeNormal = "MizuWaterTypeNormal";
+    private static readonly string InspectWaterTypeRaw = "MizuWaterTypeRaw";
+    private static readonly string InspectWaterTypeMud = "MizuWaterTypeMud";
+    private static readonly string InspectWaterTypeSea = "MizuWaterTypeSea";
 
     public static readonly string AcceptanceReportCannotBuildMulti = "MizuCannotBuildMultiWaterworksBuilding";
     public static readonly string AcceptanceReportCantBuildExceptOverWater = "MizuCantBuildExceptOverWater";

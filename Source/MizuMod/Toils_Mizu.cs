@@ -851,7 +851,7 @@ public static class Toils_Mizu
                     return;
                 }
 
-                if (actor.Map.physicalInteractionReservationManager.IsReservedBy(actor, thing))
+                if (actor != null && actor.Map.physicalInteractionReservationManager.IsReservedBy(actor, thing))
                 {
                     actor.Map.physicalInteractionReservationManager.Release(actor, actor.CurJob, thing);
                 }

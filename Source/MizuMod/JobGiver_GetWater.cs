@@ -9,7 +9,6 @@ namespace MizuMod;
 
 public class JobGiver_GetWater : ThinkNode_JobGiver
 {
-    // private const int MaxDistanceOfSearchWaterTerrain = 300;
     private const int SearchWaterIntervalTick = 180;
 
     private ThirstCategory minCategory = ThirstCategory.SlightlyThirsty;

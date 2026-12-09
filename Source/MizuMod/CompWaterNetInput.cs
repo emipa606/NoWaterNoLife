@@ -54,7 +54,7 @@ public class CompWaterNetInput : CompWaterNet
 
     public virtual float MaxInputWaterFlow => Props.maxInputWaterFlow;
 
-    public new CompProperties_WaterNetInput Props => (CompProperties_WaterNetInput)props;
+    private new CompProperties_WaterNetInput Props => (CompProperties_WaterNetInput)props;
 
     public virtual int RoofDistance => Props.roofDistance;
 

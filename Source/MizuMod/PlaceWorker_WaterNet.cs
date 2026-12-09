@@ -22,12 +22,7 @@ public class PlaceWorker_WaterNet : PlaceWorker
                 var pos = loc + (unitX * x) + (unitZ * z);
                 foreach (var t in map.thingGrid.ThingsAt(pos))
                 {
-                    if (t is IBuilding_WaterNet)
-                    {
-                        return new AcceptanceReport(MizuStrings.AcceptanceReportCannotBuildMulti.Translate());
-                    }
-
-                    if (t.def.IsBlueprint
+                    if (t is IBuilding_WaterNet || t.def.IsBlueprint
                         && typeof(IBuilding_WaterNet).IsAssignableFrom(
                             ((ThingDef)t.def.entityDefToBuild).thingClass))
                     {

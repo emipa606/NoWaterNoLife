@@ -73,12 +73,7 @@ public class Building_Well : Building_WorkTable, IBuilding_DrinkWater
 
     public void DrawWater(float amount)
     {
-        if (pool == null)
-        {
-            return;
-        }
-
-        pool.CurrentWaterVolume = Mathf.Max(pool.CurrentWaterVolume - amount, 0);
+        pool?.CurrentWaterVolume = Mathf.Max(pool.CurrentWaterVolume - amount, 0);
     }
 
     public override string GetInspectString()

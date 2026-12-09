@@ -146,12 +146,7 @@ public static class Mizu_Extensions
             return WaterTerrainType.SeaWater;
         }
 
-        if (def.IsRiver())
-        {
-            return WaterTerrainType.RawWater;
-        }
-
-        if (def.IsLakeOrPond())
+        if (def.IsRiver() || def.IsLakeOrPond())
         {
             return WaterTerrainType.RawWater;
         }

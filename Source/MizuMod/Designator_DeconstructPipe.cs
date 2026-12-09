@@ -15,8 +15,6 @@ public class Designator_DeconstructPipe : Designator_Deconstruct
         soundDragChanged = SoundDefOf.Designate_DragStandard_Changed;
         useMouseIcon = true;
         soundSucceeded = SoundDefOf.Designate_Deconstruct;
-
-        // this.hotKey = KeyBindingDefOf.DesignatorDeconstruct;
     }
 
     public override AcceptanceReport CanDesignateThing(Thing t)

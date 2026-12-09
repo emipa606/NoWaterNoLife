@@ -5,7 +5,7 @@ namespace MizuMod;
 
 public abstract class PlaceWorker_UndergroundWater : PlaceWorker
 {
-    public abstract MapComponent_WaterGrid WaterGrid { get; }
+    protected abstract MapComponent_WaterGrid WaterGrid { get; }
 
     public override AcceptanceReport AllowsPlacing(
         BuildableDef checkingDef,

@@ -31,8 +31,13 @@ public abstract class MapComponent_WaterGrid : MapComponent, ICellBoolGiver
     public Color GetCellExtraColor(int index)
     {
         var pool = pools.Find(p => p.ID == poolIDGrid[index]);
-        return UndergroundWaterMaterials.Mat(
-            Mathf.RoundToInt(pool.CurrentWaterVolumePercent * UndergroundWaterMaterials.MaterialCount)).color;
+        if (pool != null)
+        {
+            return UndergroundWaterMaterials.Mat(
+                Mathf.RoundToInt(pool.CurrentWaterVolumePercent * UndergroundWaterMaterials.MaterialCount)).color;
+        }
+
+        return Color.clear;
     }
 
     public void AddWaterPool(UndergroundWaterPool pool, IEnumerable<IntVec3> cells)
@@ -97,7 +102,6 @@ public abstract class MapComponent_WaterGrid : MapComponent, ICellBoolGiver
             // 全セルを調べ、消滅予定水源IDの場所を最小IDに変更
             for (var i = 0; i < poolIDGrid.Length; i++)
             {
-                // Log.Message("i=" + i.ToString());
                 if (mergePools.Find(p => p.ID == GetID(i)) == null)
                 {
                     continue;

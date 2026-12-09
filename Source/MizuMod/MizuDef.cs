@@ -60,7 +60,7 @@ public static class MizuDef
     public static readonly StatCategoryDef StatCategory_Water =
         DefDatabase<StatCategoryDef>.GetNamed("Mizu_WaterCategory");
 
-    public static ThingDef Thing_ClearWater = DefDatabase<ThingDef>.GetNamed("Mizu_ClearWater");
+    public static readonly ThingDef Thing_ClearWater = DefDatabase<ThingDef>.GetNamed("Mizu_ClearWater");
 
     public static ThingDef Thing_Mop = DefDatabase<ThingDef>.GetNamed("Mizu_Mop");
 
@@ -97,15 +97,15 @@ public static class MizuDef
     public static readonly ThoughtDef Thought_SippedWaterLikeBeast =
         DefDatabase<ThoughtDef>.GetNamed("Mizu_SippedWaterLikeBeast");
 
-    public static readonly WaterTypeDef WaterType_Clear = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeClear");
+    private static readonly WaterTypeDef WaterType_Clear = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeClear");
 
-    public static readonly WaterTypeDef WaterType_Mud = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeMud");
+    private static readonly WaterTypeDef WaterType_Mud = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeMud");
 
-    public static readonly WaterTypeDef WaterType_Normal = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeNormal");
+    private static readonly WaterTypeDef WaterType_Normal = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeNormal");
 
-    public static readonly WaterTypeDef WaterType_Raw = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeRaw");
+    private static readonly WaterTypeDef WaterType_Raw = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeRaw");
 
-    public static readonly WaterTypeDef WaterType_Sea = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeSea");
+    private static readonly WaterTypeDef WaterType_Sea = DefDatabase<WaterTypeDef>.GetNamed("Mizu_WaterTypeSea");
 
     static MizuDef()
     {

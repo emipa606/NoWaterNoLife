@@ -82,9 +82,6 @@ public class JobDriver_DrinkWater : JobDriver
 
             // 水地形から水分を摂取
             yield return Toils_Mizu.DrinkTerrain(WaterIndex, BaseDrinkTicksFromTerrain);
-
-            // 終了
-            // yield return Toils_Mizu.FinishDrinkTerrain(WaterIndex);
         }
     }
 }

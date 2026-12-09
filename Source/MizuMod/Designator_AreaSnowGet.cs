@@ -7,15 +7,12 @@ public abstract class Designator_AreaSnowGet : Designator
 {
     private readonly DesignateMode mode;
 
-    public Designator_AreaSnowGet(DesignateMode mode)
+    protected Designator_AreaSnowGet(DesignateMode mode)
     {
         this.mode = mode;
         soundDragSustain = SoundDefOf.Designate_DragStandard;
         soundDragChanged = SoundDefOf.Designate_DragStandard_Changed;
         useMouseIcon = true;
-
-        // this.hotKey = KeyBindingDefOf.Misc7;
-        // this.tutorTag = "AreaSnowClear";
     }
 
     public override bool DragDrawMeasurements => true;

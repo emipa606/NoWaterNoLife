@@ -12,13 +12,9 @@ public class Need_Water(Pawn pawn) : Need(pawn)
 
     public const float NeedWaterVolumePerDay = 1.5f;
 
-    private DefExtension_NeedWater extInt;
-
     private bool isSetRaceThirstRate;
 
     public int lastSearchWaterTick = Find.TickManager.TicksGame;
-
-    private float raceThirstRate = 1f;
 
     public ThirstCategory CurCategory
     {
@@ -66,9 +62,9 @@ public class Need_Water(Pawn pawn) : Need(pawn)
     {
         get
         {
-            extInt ??= def.GetModExtension<DefExtension_NeedWater>();
+            field ??= def.GetModExtension<DefExtension_NeedWater>();
 
-            return extInt;
+            return field;
         }
     }
 
@@ -80,16 +76,16 @@ public class Need_Water(Pawn pawn) : Need(pawn)
         {
             if (isSetRaceThirstRate)
             {
-                return raceThirstRate;
+                return field;
             }
 
             isSetRaceThirstRate = true;
             var raceThirstExt = pawn.def.GetModExtension<DefExtension_RaceThirstRate>();
-            raceThirstRate = raceThirstExt?.baseThirstRate ?? pawn.RaceProps.baseHungerRate;
+            field = raceThirstExt?.baseThirstRate ?? pawn.RaceProps.baseHungerRate;
 
-            return raceThirstRate;
+            return field;
         }
-    }
+    } = 1f;
 
     private float WaterFallPerTick => WaterFallPerTickAssumingCategory(CurCategory);
 

@@ -16,7 +16,7 @@ internal class CaravanIUUtility_DrawCaravanInfo
         for (var i = 0; i < codes.Count; i++)
         {
             // 食料表示処理のコード位置を頼りに挿入すべき場所を探す
-            if (codes[i].opcode == OpCodes.Call && codes[i].operand.ToString().Contains("DrawExtraInfo"))
+            if (codes[i].opcode == OpCodes.Call && codes[i].operand.ToString()!.Contains("DrawExtraInfo"))
             {
                 /* DrawExtraInfo gets called with two arguments that are push onto the stack first, therefore we want to insert after three opcodes earlier */
                 insert_index = i - 3;
@@ -30,8 +30,8 @@ internal class CaravanIUUtility_DrawCaravanInfo
 
         var new_codes = new List<CodeInstruction>
         {
-            new CodeInstruction(OpCodes.Ldsfld, AccessTools.Field(typeof(CaravanUIUtility), "tmpInfo")),
-            new CodeInstruction(OpCodes.Call,
+            new(OpCodes.Ldsfld, AccessTools.Field(typeof(CaravanUIUtility), "tmpInfo")),
+            new(OpCodes.Call,
                 AccessTools.Method(typeof(MizuCaravanUtility), nameof(MizuCaravanUtility.DrawDaysWorthOfWater)))
         };
 

@@ -15,10 +15,4 @@ public class DefExtension_NeedWater : DefModExtension
     public readonly float thirstyBorder = 0.24f;
 
     public readonly float urgentlyThirstyBorder = 0.12f;
-
-    // public SimpleCurve fallPerTickFromTempCurve = new SimpleCurve
-    // {
-    // new CurvePoint(30f, 0f),
-    // new CurvePoint(130f, 1.5E-05f),
-    // };
 }

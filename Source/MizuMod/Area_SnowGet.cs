@@ -15,7 +15,7 @@ public class Area_SnowGet : Area
 
     public override string Label => MizuStrings.AreaSnowGet.Translate();
 
-    public override Color Color => new Color(0.5f, 0.0f, 0.0f);
+    public override Color Color => new(0.5f, 0.0f, 0.0f);
 
     public override int ListPriority => 4000;
 

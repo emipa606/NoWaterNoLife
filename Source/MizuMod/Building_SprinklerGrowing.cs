@@ -42,8 +42,8 @@ public class Building_SprinklerGrowing : Building_WaterNet
 
                 // 設備と同じ部屋に属するセル(肥沃度あり)
                 // 暫定で植木鉢は無効とする
-                var sameRoomCells = cells.Where(
-                    c => c.GetRoom(Map) == room && Map.terrainGrid.TerrainAt(c).fertility >= 0.01f);
+                var sameRoomCells = cells.Where(c =>
+                    c.GetRoom(Map) == room && Map.terrainGrid.TerrainAt(c).fertility >= 0.01f);
 
                 var wateringComp = Map.GetComponent<MapComponent_Watering>();
 

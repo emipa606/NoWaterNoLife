@@ -443,7 +443,7 @@ public class WorkGiver_DoBillWater : WorkGiver_DoBill
         return true;
     }
 
-    private bool IsFoundWater(IBillGiver giver, DefExtension_WaterRecipe ext)
+    private static bool IsFoundWater(IBillGiver giver, DefExtension_WaterRecipe ext)
     {
         if (ext == null)
         {
@@ -540,7 +540,7 @@ public class WorkGiver_DoBillWater : WorkGiver_DoBill
         }
     }
 
-    private bool IsNotFullWater(IBillGiver giver, DefExtension_WaterRecipe ext, List<ThingCount> chosen)
+    private static bool IsNotFullWater(IBillGiver giver, DefExtension_WaterRecipe ext, List<ThingCount> chosen)
     {
         if (ext == null)
         {
@@ -555,9 +555,7 @@ public class WorkGiver_DoBillWater : WorkGiver_DoBill
         switch (ext.recipeType)
         {
             case DefExtension_WaterRecipe.RecipeType.DrawFromTerrain:
-                return true;
             case DefExtension_WaterRecipe.RecipeType.DrawFromWaterPool:
-                return true;
             case DefExtension_WaterRecipe.RecipeType.DrawFromWaterNet:
                 return true;
             case DefExtension_WaterRecipe.RecipeType.PourWater:
@@ -595,16 +593,6 @@ public class WorkGiver_DoBillWater : WorkGiver_DoBill
             {
                 continue;
             }
-
-            //// 再チェック時間を過ぎていないかチェック(右クリックメニューからの場合は例外)
-            //if (Find.TickManager.TicksGame < bill.nextTickToSearchForIngredients && FloatMenuMakerMap.makingFor != pawn)
-            //{
-            //    continue;
-            //}
-
-            //// チェック時間更新
-            //bill.nextTickToSearchForIngredients =
-            //    Find.TickManager.TicksGame + ReCheckFailedBillTicksRange.RandomInRange;
 
             // 今それをする必要があるか
             if (!bill.ShouldDoNow())

@@ -14,7 +14,7 @@ public class JobDriver_GetSnow : JobDriver
 
     private float workDone;
 
-    private float TotalNeededWork => GetWorkPerSnowDepth * WorkGiver_GetSnow.ConsumeSnowPerOne;
+    private static float TotalNeededWork => GetWorkPerSnowDepth * WorkGiver_GetSnow.ConsumeSnowPerOne;
 
     public override bool TryMakePreToilReservations(bool errorOnFailed)
     {

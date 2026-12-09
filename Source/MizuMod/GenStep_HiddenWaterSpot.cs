@@ -4,9 +4,9 @@ namespace MizuMod;
 
 public class GenStep_HiddenWaterSpot : GenStep
 {
-    public readonly int allSpotNum = 100;
-    public readonly int blockSizeX = 30;
-    public readonly int blockSizeZ = 30;
+    private readonly int allSpotNum = 100;
+    private readonly int blockSizeX = 30;
+    private readonly int blockSizeZ = 30;
 
     public override int SeedPart => 38449900;
 

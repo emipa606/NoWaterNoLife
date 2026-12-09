@@ -226,10 +226,6 @@ public class WorkGiver_WaterFarm : WorkGiver_Scanner
         return job;
     }
 
-    // public override IEnumerable<Thing> PotentialWorkThingsGlobal(Pawn pawn)
-    // {
-    // return pawn.Map.listerThings.ThingsInGroup(ThingRequestGroup.BuildingArtificial).Where((t) => t is IPlantToGrowSettable);
-    // }
     public override IEnumerable<IntVec3> PotentialWorkCellsGlobal(Pawn pawn)
     {
         IEnumerable<IntVec3> potentialCells = null;

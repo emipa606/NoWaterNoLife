@@ -4,24 +4,22 @@ namespace MizuMod;
 
 public class Building_UndergroundShallowWaterPump : Building_UndergroundWaterPump
 {
-    private MapComponent_WaterGrid waterGrid;
-
     protected override MapComponent_WaterGrid WaterGrid
     {
         get
         {
-            if (waterGrid != null)
+            if (field != null)
             {
-                return waterGrid;
+                return field;
             }
 
-            waterGrid = Map.GetComponent<MapComponent_ShallowWaterGrid>();
-            if (waterGrid == null)
+            field = Map.GetComponent<MapComponent_ShallowWaterGrid>();
+            if (field == null)
             {
                 Log.Message("[NoWaterNoLife]: Found no watergrid");
             }
 
-            return waterGrid;
+            return field;
         }
     }
 }

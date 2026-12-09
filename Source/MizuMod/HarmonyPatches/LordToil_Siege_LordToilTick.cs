@@ -17,7 +17,7 @@ internal class LordToil_Siege_LordToilTick
 
         for (var i = 0; i < codes.Count; i++)
         {
-            if (codes[i].opcode == OpCodes.Call && codes[i].operand.ToString().Contains("DropSupplies"))
+            if (codes[i].opcode == OpCodes.Call && codes[i].operand.ToString()!.Contains("DropSupplies"))
             {
                 insert_index = i + 1;
             }
@@ -30,11 +30,11 @@ internal class LordToil_Siege_LordToilTick
 
         var insert_codes = new List<CodeInstruction>
         {
-            new CodeInstruction(OpCodes.Ldarg_0),
-            new CodeInstruction(OpCodes.Ldsfld,
+            new(OpCodes.Ldarg_0),
+            new(OpCodes.Ldsfld,
                 AccessTools.Field(typeof(MizuDef), nameof(MizuDef.Thing_ClearWater))),
-            new CodeInstruction(OpCodes.Ldc_I4_S, 20),
-            new CodeInstruction(OpCodes.Call,
+            new(OpCodes.Ldc_I4_S, 20),
+            new(OpCodes.Call,
                 AccessTools.Method(typeof(LordToil_Siege), "DropSupplies", [typeof(ThingDef), typeof(int)]))
         };
 

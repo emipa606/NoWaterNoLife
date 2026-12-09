@@ -13,7 +13,7 @@ public class CompWaterTool : ThingComp
 
     public float MaxWaterVolume => Props.maxWaterVolume;
 
-    public CompProperties_WaterTool Props => (CompProperties_WaterTool)props;
+    private CompProperties_WaterTool Props => (CompProperties_WaterTool)props;
 
     public WaterType StoredWaterType
     {

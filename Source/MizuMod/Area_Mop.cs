@@ -15,7 +15,7 @@ public class Area_Mop : Area
 
     public override string Label => MizuStrings.AreaMop.Translate();
 
-    public override Color Color => new Color(0.3f, 0.3f, 0.9f);
+    public override Color Color => new(0.3f, 0.3f, 0.9f);
 
     public override int ListPriority => 3999;
 

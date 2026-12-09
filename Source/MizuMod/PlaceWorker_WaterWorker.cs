@@ -6,7 +6,7 @@ namespace MizuMod;
 public class PlaceWorker_WaterWorker : PlaceWorker
 {
     // デバッグ用
-    private MapComponent_HiddenWaterSpot HiddenWaterSpot =>
+    private static MapComponent_HiddenWaterSpot HiddenWaterSpot =>
         Find.CurrentMap.GetComponent<MapComponent_HiddenWaterSpot>();
 
     public override AcceptanceReport AllowsPlacing(BuildableDef checkingDef, IntVec3 loc, Rot4 rot, Map map,

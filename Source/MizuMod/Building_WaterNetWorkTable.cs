@@ -7,15 +7,11 @@ namespace MizuMod;
 
 public class Building_WaterNetWorkTable : Building_WorkTable, IBuilding_WaterNet
 {
-    protected CompFlickable flickableComp;
+    private CompFlickable flickableComp;
 
     private CompWaterNetInput inputComp;
 
-    private CompWaterNetOutput outputComp;
-
     private CompPowerTrader powerTraderComp;
-
-    private CompWaterSource sourceComp;
 
     private CompWaterNetTank tankComp;
 
@@ -128,9 +124,9 @@ public class Building_WaterNetWorkTable : Building_WorkTable, IBuilding_WaterNet
     {
         get
         {
-            outputComp ??= GetComp<CompWaterNetOutput>();
+            field ??= GetComp<CompWaterNetOutput>();
 
-            return outputComp;
+            return field;
         }
     }
 
@@ -148,9 +144,9 @@ public class Building_WaterNetWorkTable : Building_WorkTable, IBuilding_WaterNet
     {
         get
         {
-            sourceComp ??= GetComp<CompWaterSource>();
+            field ??= GetComp<CompWaterSource>();
 
-            return sourceComp;
+            return field;
         }
     }
 

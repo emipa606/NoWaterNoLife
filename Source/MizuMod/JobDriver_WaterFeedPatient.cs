@@ -42,23 +42,22 @@ internal class JobDriver_WaterFeedPatient : JobDriver
 
         // 水(食事)が使用不可能になったらFail
         this.FailOnDestroyedNullOrForbidden(WaterIndex);
-        this.FailOn(
-            () =>
+        this.FailOn(() =>
+        {
+            if (Patient == null)
             {
-                if (Patient == null)
-                {
-                    return true;
-                }
+                return true;
+            }
 
-                // 患者がベッドに入ってなかったらFail
-                if (!Patient.InBed())
-                {
-                    return true;
-                }
+            // 患者がベッドに入ってなかったらFail
+            if (!Patient.InBed())
+            {
+                return true;
+            }
 
-                // 到達不能になっていたらFail
-                return !pawn.CanReach(Patient, PathEndMode.ClosestTouch, Danger.Deadly);
-            });
+            // 到達不能になっていたらFail
+            return !pawn.CanReach(Patient, PathEndMode.ClosestTouch, Danger.Deadly);
+        });
 
         // 水が予約出来ない状態なら中断
         if (!pawn.CanReserveAndReach(TargetA, PathEndMode.Touch, Danger.Deadly, 1, job.count))

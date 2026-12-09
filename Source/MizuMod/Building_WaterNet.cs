@@ -9,15 +9,9 @@ public class Building_WaterNet : Building, IBuilding_WaterNet
 {
     protected CompFlickable flickableComp;
 
-    private CompWaterNetInput inputComp;
-
-    private CompWaterNetOutput outputComp;
-
     private CompPowerTrader powerTraderComp;
 
     private CompWaterSource sourceComp;
-
-    private CompWaterNetTank tankComp;
 
     // コネクタがあるか
     public virtual bool HasConnector => HasInputConnector || HasOutputConnector;
@@ -35,9 +29,9 @@ public class Building_WaterNet : Building, IBuilding_WaterNet
     {
         get
         {
-            inputComp ??= GetComp<CompWaterNetInput>();
+            field ??= GetComp<CompWaterNetInput>();
 
-            return inputComp;
+            return field;
         }
     }
 
@@ -65,9 +59,9 @@ public class Building_WaterNet : Building, IBuilding_WaterNet
     {
         get
         {
-            outputComp ??= GetComp<CompWaterNetOutput>();
+            field ??= GetComp<CompWaterNetOutput>();
 
-            return outputComp;
+            return field;
         }
     }
 
@@ -98,9 +92,9 @@ public class Building_WaterNet : Building, IBuilding_WaterNet
     {
         get
         {
-            tankComp ??= GetComp<CompWaterNetTank>();
+            field ??= GetComp<CompWaterNetTank>();
 
-            return tankComp;
+            return field;
         }
     }
 

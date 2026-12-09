@@ -7,11 +7,11 @@ namespace MizuMod;
 
 public class CompDestroyMessage : ThingComp
 {
-    public List<DestroyMode> DestroyModes => Props.destroyModes;
+    private List<DestroyMode> DestroyModes => Props.destroyModes;
 
-    public string MessageKey => Props.messageKey;
+    private string MessageKey => Props.messageKey;
 
-    public CompProperties_DestroyMessage Props => (CompProperties_DestroyMessage)props;
+    private CompProperties_DestroyMessage Props => (CompProperties_DestroyMessage)props;
 
     public override void PostDestroy(DestroyMode mode, Map previousMap)
     {

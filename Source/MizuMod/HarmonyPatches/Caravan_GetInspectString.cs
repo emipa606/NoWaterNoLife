@@ -18,11 +18,11 @@ internal class Caravan_GetInspectString
         var codes = new List<CodeInstruction>(instructions);
         for (var i = 0; i < codes.Count; i++)
         {
-            if (found_caravanDaysOfFood == false)
+            if (!found_caravanDaysOfFood)
             {
                 if (codes[i].opcode != OpCodes.Ldstr ||
-                    codes[i].operand.ToString().Contains("CaravanDaysOfFoodRot") ||
-                    !codes[i].operand.ToString().Contains("CaravanDaysOfFood"))
+                    codes[i].operand.ToString()!.Contains("CaravanDaysOfFoodRot") ||
+                    !codes[i].operand.ToString()!.Contains("CaravanDaysOfFood"))
                 {
                     continue;
                 }
@@ -51,8 +51,8 @@ internal class Caravan_GetInspectString
 
         var new_codes = new List<CodeInstruction>
         {
-            new CodeInstruction(OpCodes.Ldarg_0), new CodeInstruction(OpCodes.Ldloc_0),
-            new CodeInstruction(OpCodes.Call,
+            new(OpCodes.Ldarg_0), new(OpCodes.Ldloc_0),
+            new(OpCodes.Call,
                 AccessTools.Method(typeof(MizuCaravanUtility),
                     nameof(MizuCaravanUtility.AppendWaterWorthToCaravanInspectString)))
         };

@@ -12,23 +12,22 @@ public static class MizuGraphics
 
     public static readonly List<Graphic_Linked> LinkedWaterBoxes;
 
-    public static readonly Graphic WaterNet = GraphicDatabase.Get<Graphic_Single>(
+    private static readonly Graphic WaterNet = GraphicDatabase.Get<Graphic_Single>(
         "Things/Building/Production/Mizu_WaterNet",
         ShaderDatabase.MetaOverlay);
 
-    public static readonly Graphic_LinkedWaterNetOverlay LinkedWaterNetOverlay =
-        new Graphic_LinkedWaterNetOverlay(WaterNet);
+    public static readonly Graphic_LinkedWaterNetOverlay LinkedWaterNetOverlay = new(WaterNet);
 
     public static readonly Graphic WaterPipe =
         GraphicDatabase.Get<Graphic_Single>("Things/Building/Production/Mizu_WaterPipe",
             ShaderDatabase.Transparent);
 
-    public static readonly Graphic_LinkedWaterNet LinkedWaterPipe = new Graphic_LinkedWaterNet(WaterPipe);
+    public static readonly Graphic_LinkedWaterNet LinkedWaterPipe = new(WaterPipe);
 
-    public static readonly Graphic WaterPipeClear =
+    private static readonly Graphic WaterPipeClear =
         GraphicDatabase.Get<Graphic_Single>("Things/Mizu_Clear", ShaderDatabase.Transparent);
 
-    public static readonly Graphic_LinkedWaterNet LinkedWaterPipeClear = new Graphic_LinkedWaterNet(WaterPipeClear);
+    public static readonly Graphic_LinkedWaterNet LinkedWaterPipeClear = new(WaterPipeClear);
 
     public static readonly Texture2D Texture_ButtonIngest = ContentFinder<Texture2D>.Get("UI/Buttons/Ingest");
 

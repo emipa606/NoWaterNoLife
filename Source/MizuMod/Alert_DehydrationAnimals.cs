@@ -13,7 +13,7 @@ public class Alert_DehydrationAnimals : Alert
         defaultLabel = MizuStrings.AlertDehydrationAnimal.Translate();
     }
 
-    private IEnumerable<Pawn> DehydratingAnimals =>
+    private static IEnumerable<Pawn> DehydratingAnimals =>
         from p in PawnsFinder.AllMaps_SpawnedPawnsInFaction(Faction.OfPlayer)
         where p.HostFaction == null && !p.RaceProps.Humanlike
         where p.needs.Water() != null && p.needs.Water().Dehydrating

@@ -18,7 +18,7 @@ public abstract class GenStep_UndergroundWater : GenStep
 
     protected readonly float rainRegenRatePerCell = 5.0f;
 
-    protected FloatRange baseRegenRateRange = new FloatRange(10.0f, 20.0f);
+    protected FloatRange baseRegenRateRange = new(10.0f, 20.0f);
 
-    protected IntRange poolCellRange = new IntRange(30, 100);
+    protected IntRange poolCellRange = new(30, 100);
 }

@@ -9,19 +9,18 @@ public class WaterNet
 {
     private static int nextID = 1;
 
+    public readonly int ID;
+
     private readonly HashSet<IBuilding_WaterNet> allTanks = [];
 
     private readonly HashSet<IBuilding_WaterNet> drainers = [];
 
-    public readonly int ID;
-
     private readonly Dictionary<CompProperties_WaterNetInput.InputType, HashSet<IBuilding_WaterNet>> inputterTypeDic
-        = new Dictionary<CompProperties_WaterNetInput.InputType, HashSet<IBuilding_WaterNet>>();
+        = new();
 
     private readonly HashSet<IBuilding_WaterNet> outputters = [];
 
-    private readonly Dictionary<CompProperties_WaterNetTank.DrawType, HashSet<IBuilding_WaterNet>> tankTypeDic =
-        new Dictionary<CompProperties_WaterNetTank.DrawType, HashSet<IBuilding_WaterNet>>();
+    private readonly Dictionary<CompProperties_WaterNetTank.DrawType, HashSet<IBuilding_WaterNet>> tankTypeDic = new();
 
     public WaterNet()
     {
@@ -133,10 +132,9 @@ public class WaterNet
 
         while (totalAmount > 0.0f)
         {
-            var tanks = AllThings.FindAll(
-                t => t.TankComp is { AmountCanAccept: > 0.0f } && t.InputComp != null
-                                                               && t.InputComp.InputTypes.Contains(
-                                                                   CompProperties_WaterNetInput.InputType.WaterNet));
+            var tanks = AllThings.FindAll(t => t.TankComp is { AmountCanAccept: > 0.0f } && t.InputComp != null
+                && t.InputComp.InputTypes.Contains(
+                    CompProperties_WaterNetInput.InputType.WaterNet));
 
             if (tanks.Count == 0)
             {
@@ -341,33 +339,32 @@ public class WaterNet
                 (WaterType)Mathf.Min((int)outputWaterType, (int)outputter.OutputComp.OutputWaterType);
 
             // 出力設備が現在出力可能な相手のリスト
-            var effectiveInputters = inputterTypeDic[CompProperties_WaterNetInput.InputType.WaterNet].Where(
-                t =>
+            var effectiveInputters = inputterTypeDic[CompProperties_WaterNetInput.InputType.WaterNet].Where(t =>
+            {
+                // 自分自身は除外
+                if (t == outputter)
                 {
-                    // 自分自身は除外
-                    if (t == outputter)
-                    {
-                        return false;
-                    }
+                    return false;
+                }
 
-                    // 機能していないものは除外
-                    if (!t.InputComp.IsActivated)
-                    {
-                        return false;
-                    }
+                // 機能していないものは除外
+                if (!t.InputComp.IsActivated)
+                {
+                    return false;
+                }
 
-                    // タンクが満タンであれば除外
-                    return t.TankComp is not { AmountCanAccept: <= 0.0f } &&
-                           // 出力水質が入力可能水質リストになければ除外
-                           t.InputComp.AcceptWaterTypes.Contains(outputter.OutputComp.OutputWaterType);
-                });
+                // タンクが満タンであれば除外
+                return t.TankComp is not { AmountCanAccept: <= 0.0f } &&
+                       // 出力水質が入力可能水質リストになければ除外
+                       t.InputComp.AcceptWaterTypes.Contains(outputter.OutputComp.OutputWaterType);
+            });
 
             // 残り出力量
             var remainOutputWaterFlow = outputter.OutputComp.OutputWaterFlow;
 
             // 出力可能な相手のうち、定量入力を必要とするタイプを先に割り振る
-            var constantInputters = effectiveInputters.Where(
-                t => t.InputComp.InputWaterFlowType == CompProperties_WaterNetInput.InputWaterFlowType.Constant);
+            var constantInputters = effectiveInputters.Where(t =>
+                t.InputComp.InputWaterFlowType == CompProperties_WaterNetInput.InputWaterFlowType.Constant);
             foreach (var inputter in constantInputters)
             {
                 var actualInputWaterFlow = inputter.InputComp.MaxInputWaterFlow - inputter.InputComp.InputWaterFlow;
@@ -386,24 +383,23 @@ public class WaterNet
             // 処理高速化のため、残り出力を可能な限り無駄にせず割り振るループは削除
 
             // 出力可能な相手のうち、任意入力で良い物
-            var anyInputters = effectiveInputters.Where(
-                t =>
+            var anyInputters = effectiveInputters.Where(t =>
+            {
+                // 入力が任意で良いもの以外は除外
+                if (t.InputComp.InputWaterFlowType != CompProperties_WaterNetInput.InputWaterFlowType.Any)
                 {
-                    // 入力が任意で良いもの以外は除外
-                    if (t.InputComp.InputWaterFlowType != CompProperties_WaterNetInput.InputWaterFlowType.Any)
-                    {
-                        return false;
-                    }
+                    return false;
+                }
 
-                    // タンクがあり満タンになったものは除外
-                    if (t.TankComp is { AmountCanAccept: <= 0.0f })
-                    {
-                        return false;
-                    }
+                // タンクがあり満タンになったものは除外
+                if (t.TankComp is { AmountCanAccept: <= 0.0f })
+                {
+                    return false;
+                }
 
-                    // 入力量が最大まで達している物は除外
-                    return !(t.InputComp.InputWaterFlow >= t.InputComp.MaxInputWaterFlow);
-                });
+                // 入力量が最大まで達している物は除外
+                return !(t.InputComp.InputWaterFlow >= t.InputComp.MaxInputWaterFlow);
+            });
             var buildingWaterNets = anyInputters as IBuilding_WaterNet[] ?? anyInputters.ToArray();
             if (buildingWaterNets.Length <= 0)
             {

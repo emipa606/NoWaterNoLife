@@ -35,8 +35,8 @@ public class Building_Faucet : Building_WaterNetWorkTable, IBuilding_DrinkWater
             return false;
         }
 
-        var waterItemDef = MizuDef.List_WaterItem.First(
-            thingDef => thingDef.GetCompProperties<CompProperties_WaterSource>().waterType == targetWaterType);
+        var waterItemDef = MizuDef.List_WaterItem.First(thingDef =>
+            thingDef.GetCompProperties<CompProperties_WaterSource>().waterType == targetWaterType);
         var compprop = waterItemDef.GetCompProperties<CompProperties_WaterSource>();
 
         // 汲める予定の水アイテムの水の量より多い

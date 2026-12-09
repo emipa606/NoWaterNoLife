@@ -46,7 +46,7 @@ internal class Caravan_ForageTracker_Forage
                 }
 
                 // 心情要求がなければここで終了
-                if (pawn.needs.mood == null)
+                if (pawn.needs?.mood == null)
                 {
                     continue;
                 }

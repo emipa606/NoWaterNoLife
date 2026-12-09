@@ -49,7 +49,7 @@ public class StatPart_Water : StatPart
         val *= WaterMultiplier(pawn.needs.Water().CurCategory);
     }
 
-    private string GetLabel(ThirstCategory thirst)
+    private static string GetLabel(ThirstCategory thirst)
     {
         switch (thirst)
         {

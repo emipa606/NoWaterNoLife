@@ -14,7 +14,7 @@ public class Alert_DehydrationColonists : Alert
         defaultPriority = AlertPriority.High;
     }
 
-    private IEnumerable<Pawn> DehydratingColonists =>
+    private static IEnumerable<Pawn> DehydratingColonists =>
         from p in PawnsFinder.AllMaps_FreeColonistsSpawned
         where p.needs.Water() != null && p.needs.Water().Dehydrating
         select p;
