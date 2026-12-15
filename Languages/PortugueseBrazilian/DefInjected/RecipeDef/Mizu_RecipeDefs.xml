@@ -1,87 +1,130 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- Draw Water From Terrain -->
-  <Mizu_DrawWater.label>Coletar água.</Mizu_DrawWater.label>
-  <Mizu_DrawWater.description>Obter água potável. O tipo de água depende do local.</Mizu_DrawWater.description>
-  <Mizu_DrawWater.jobString>Coletando água.</Mizu_DrawWater.jobString>
-
-  <Mizu_DrawWaterMulti.label>Coletar água (x5)</Mizu_DrawWaterMulti.label>
-  <Mizu_DrawWaterMulti.description>Obter água potável. O tipo de água depende do local.</Mizu_DrawWaterMulti.description>
-  <Mizu_DrawWaterMulti.jobString>Coletando água.</Mizu_DrawWaterMulti.jobString>
-
-
-  <!-- Extrair água da piscina de água -->
-
-  <Mizu_DrawWaterFromWaterPool.label>Coletar água subterrânea</Mizu_DrawWaterFromWaterPool.label>
-  <Mizu_DrawWaterFromWaterPool.description>Tira água do subsolo</Mizu_DrawWaterFromWaterPool.description>
-  <Mizu_DrawWaterFromWaterPool.jobString>Coletando água subterrânea.</Mizu_DrawWaterFromWaterPool.jobString>
-
-  <Mizu_DrawWaterFromWaterPoolMulti.label>Coletar água subterrânea (x5)</Mizu_DrawWaterFromWaterPoolMulti.label>
-  <Mizu_DrawWaterFromWaterPoolMulti.description>Tira água do subsolo</Mizu_DrawWaterFromWaterPoolMulti.description>
-  <Mizu_DrawWaterFromWaterPoolMulti.jobString>Coletando água subterrânea.</Mizu_DrawWaterFromWaterPoolMulti.jobString>
-
-
-  <!-- Extrair água da rede de água -->
-
-  <Mizu_DrawWaterFromWaterNet.label>Coletando água da torneira</Mizu_DrawWaterFromWaterNet.label>
-  <Mizu_DrawWaterFromWaterNet.description>Coletar água da torneira</Mizu_DrawWaterFromWaterNet.description>
-  <Mizu_DrawWaterFromWaterNet.jobString>Coletando água da torneira.</Mizu_DrawWaterFromWaterNet.jobString>
-
-  <Mizu_DrawWaterFromWaterNetMulti.label>Coletando água da torneira (x5)</Mizu_DrawWaterFromWaterNetMulti.label>
-  <Mizu_DrawWaterFromWaterNetMulti.description>Coletar água da torneira</Mizu_DrawWaterFromWaterNetMulti.description>
-  <Mizu_DrawWaterFromWaterNetMulti.jobString>Coletando água da torneira.</Mizu_DrawWaterFromWaterNetMulti.jobString>
-
-
-  <!-- Desenhe Água Da WaterBox -->
-
-  <Mizu_DrawWaterFromWaterBox.label>Coletar Água do Tanque</Mizu_DrawWaterFromWaterBox.label>
-  <Mizu_DrawWaterFromWaterBox.description>Retirar água de um tanque</Mizu_DrawWaterFromWaterBox.description>
-  <Mizu_DrawWaterFromWaterBox.jobString>Coletando água do tanque.</Mizu_DrawWaterFromWaterBox.jobString>
-
-  <Mizu_DrawWaterFromWaterBoxMulti.label>Coletar Água do Tanque x5</Mizu_DrawWaterFromWaterBoxMulti.label>
-  <Mizu_DrawWaterFromWaterBoxMulti.description>Retirar água de um tanque</Mizu_DrawWaterFromWaterBoxMulti.description>
-  <Mizu_DrawWaterFromWaterBoxMulti.jobString>Coletando água do tanque.</Mizu_DrawWaterFromWaterBoxMulti.jobString>
-
-
-  <!-- Deite água -->
-
-  <Mizu_PourWater.label>Despeje água (x5)</Mizu_PourWater.label>
-  <Mizu_PourWater.description>Despeje a água em um local de armazenamento.</Mizu_PourWater.description>
-  <Mizu_PourWater.jobString>Despejando água.</Mizu_PourWater.jobString>
-
-
-  <!-- Pour Water Multi -->
-
-  <Mizu_PourWaterMulti.label>Despeje Água (x25)</Mizu_PourWaterMulti.label>
-  <Mizu_PourWaterMulti.description>Despeje a água em um local de armazenamento.</Mizu_PourWaterMulti.description>
-  <Mizu_PourWaterMulti.jobString>Despejando água.</Mizu_PourWaterMulti.jobString><!-- others --><Mizu_PurifyWater.label>Filtrar água</Mizu_PurifyWater.label>
-  <Mizu_PurifyWater.description>Uma água pura é filtrada com carvão.</Mizu_PurifyWater.description>
-  <Mizu_PurifyWater.jobString>Filtrando a água.</Mizu_PurifyWater.jobString>
-
-  <Mizu_BoilRawWater.label>Ferver água impura</Mizu_BoilRawWater.label>
-  <Mizu_BoilRawWater.description>Transforme a água impura em água pura.</Mizu_BoilRawWater.description>
-  <Mizu_BoilRawWater.jobString>Fervendo água impura.</Mizu_BoilRawWater.jobString>
-
-  <Mizu_PercolateMudWater.label>Filtrar água com lama</Mizu_PercolateMudWater.label>
-  <Mizu_PercolateMudWater.description>Filtre e ferva a água com lama até virar água normal.</Mizu_PercolateMudWater.description>
-  <Mizu_PercolateMudWater.jobString>Filtrando a lama.</Mizu_PercolateMudWater.jobString>
-
-  <Mizu_DesalinateSeaWater.label>Dessalinizar água salgada</Mizu_DesalinateSeaWater.label>
-  <Mizu_DesalinateSeaWater.description>Dessalinização da água salgada em água comum.</Mizu_DesalinateSeaWater.description>
-  <Mizu_DesalinateSeaWater.jobString>Dessalinizando a água salgada.</Mizu_DesalinateSeaWater.jobString>
-
-  <Mizu_PurifyWaterMulti.label>Filtrar água (X5)</Mizu_PurifyWaterMulti.label>
-  <Mizu_PurifyWaterMulti.description>Uma água pura é filtrada com carvão.</Mizu_PurifyWaterMulti.description>
-  <Mizu_PurifyWaterMulti.jobString>Filtrando a água.</Mizu_PurifyWaterMulti.jobString>
-
-  <Mizu_BoilRawWaterMulti.label>Ferver água impura (x5)</Mizu_BoilRawWaterMulti.label>
-  <Mizu_BoilRawWaterMulti.description>Transforme a água impura em água pura.</Mizu_BoilRawWaterMulti.description>
-  <Mizu_BoilRawWaterMulti.jobString>Fervendo água impura.</Mizu_BoilRawWaterMulti.jobString>
-
-  <Mizu_PercolateMudWaterMulti.label>Filtrar água com lama (x5)</Mizu_PercolateMudWaterMulti.label>
-  <Mizu_PercolateMudWaterMulti.description>Filtre e ferva a água com lama até virar água normal.</Mizu_PercolateMudWaterMulti.description>
-  <Mizu_PercolateMudWaterMulti.jobString>Filtrando a lama.</Mizu_PercolateMudWaterMulti.jobString>
-
-  <Mizu_DesalinateSeaWaterMulti.label>Dessalinizar água salgada (x5)</Mizu_DesalinateSeaWaterMulti.label>
-  <Mizu_DesalinateSeaWaterMulti.description>Dessalinização da água salgada em água comum.</Mizu_DesalinateSeaWaterMulti.description>
-  <Mizu_DesalinateSeaWaterMulti.jobString>Dessalinizando a água salgada.</Mizu_DesalinateSeaWaterMulti.jobString><!--The following translations were generated by https://www.deepl.com/--><!-- EN: boil raw water --><!-- EN: boil raw water for converting to water. --><!-- EN: Boiling raw water. --><!-- EN: boil raw water x5 --><!-- EN: boil raw water x5 for converting to water. --><!-- EN: bottle snow --><Mizu_BottleSnow.label>瓶雪</Mizu_BottleSnow.label><!-- EN: bottle snow for preservation. --><Mizu_BottleSnow.description>瓶雪保存。</Mizu_BottleSnow.description><!-- EN: Bottling snow. --><Mizu_BottleSnow.jobString>瓶装雪</Mizu_BottleSnow.jobString><!-- EN: bottle snow x5 --><Mizu_BottleSnowMulti.label>瓶雪 x5</Mizu_BottleSnowMulti.label><!-- EN: bottle snow x5 for preservation. --><Mizu_BottleSnowMulti.description>瓶雪 x5 用于保存。</Mizu_BottleSnowMulti.description><Mizu_BottleSnowMulti.jobString>瓶装雪</Mizu_BottleSnowMulti.jobString><!-- EN: desalinate seawater --><!-- EN: desalinate seawater for converting to water. --><!-- EN: Desalinating seawater. --><!-- EN: desalinate seawater x5 --><!-- EN: desalinate seawater x5 for converting to water. --><!-- EN: draw water at this spot --><!-- EN: Draws water for drinking. the type of water depends on terrain. --><!-- EN: Drawing water. --><!-- EN: draw water from water box --><!-- EN: Draws water from water box for drinking --><!-- EN: Drawing water from water box. --><!-- EN: draw water x5 from water box --><!-- EN: Draws water x5 from water box for drinking --><!-- EN: draw water from waterworks --><!-- EN: Draws water from waterworks for drinking --><!-- EN: Drawing water from waterworks. --><!-- EN: draw water x5 from waterworks --><!-- EN: Draws water x5 from waterworks for drinking --><!-- EN: draw raw water from underground --><!-- EN: Draws water from underground for drinking --><!-- EN: Drawing water from underground. --><!-- EN: draw water x5 from underground --><!-- EN: Draws water x5 from underground for drinking --><!-- EN: draw water x5 at this spot --><!-- EN: Draws water x5 for drinking. the type of water depends on terrain. --><!-- EN: harvest ice at this spot --><Mizu_HarvestIce.label>在此处收获冰块</Mizu_HarvestIce.label><!-- EN: Harvests ice. --><Mizu_HarvestIce.description>收获冰。</Mizu_HarvestIce.description><!-- EN: Harvesting ice. --><Mizu_HarvestIce.jobString>采冰。</Mizu_HarvestIce.jobString><!-- EN: harvest ice x5 at this spot --><Mizu_HarvestIceMulti.label>在此处收获冰块 x5</Mizu_HarvestIceMulti.label><!-- EN: Harvests ice x5. --><Mizu_HarvestIceMulti.description>收获冰块 x5。</Mizu_HarvestIceMulti.description><Mizu_HarvestIceMulti.jobString>采冰。</Mizu_HarvestIceMulti.jobString><!-- EN: make shaved ice --><Mizu_MakeShavedIce.label>制作刨冰</Mizu_MakeShavedIce.label><Mizu_MakeShavedIce.description>制作刨冰</Mizu_MakeShavedIce.description><!-- EN: Making shaved ice. --><Mizu_MakeShavedIce.jobString>制作刨冰</Mizu_MakeShavedIce.jobString><!-- EN: percolate mud water --><!-- EN: percolate and boil mud water for converting to normal water --><!-- EN: Percolating mud water. --><!-- EN: percolate mud water x5 --><!-- EN: percolate and boil mud water x5 for converting to normal water --><!-- EN: pour water x5 --><!-- EN: pour water x5 to water storing building. --><!-- EN: Pouring water. --><!-- EN: pour water x25 --><!-- EN: pour water x25 to water storing building. --><!-- EN: filter water --><!-- EN: filter water by using charcoal to product clear water. --><!-- EN: Filtering water. --><!-- EN: filter water x5 --><!-- EN: filter water x5 by using charcoal to product clear water. --></LanguageData>
+  <!--The following translations were generated by https://www.deepl.com/-->
+  <!-- EN: boil raw water -->
+  <Mizu_BoilRawWater.label>ferver água não tratada</Mizu_BoilRawWater.label>
+  <!-- EN: boil raw water for converting to water. -->
+  <Mizu_BoilRawWater.description>Ferva água bruta para transformá-la em água potável.</Mizu_BoilRawWater.description>
+  <!-- EN: Boiling raw water. -->
+  <Mizu_BoilRawWater.jobString>Fervendo água não tratada.</Mizu_BoilRawWater.jobString>
+  <!-- EN: boil raw water x5 -->
+  <Mizu_BoilRawWaterMulti.label>ferver água bruta x5</Mizu_BoilRawWaterMulti.label>
+  <!-- EN: boil raw water x5 for converting to water. -->
+  <Mizu_BoilRawWaterMulti.description>Ferva água bruta x5 para transformá-la em água.</Mizu_BoilRawWaterMulti.description>
+  <Mizu_BoilRawWaterMulti.jobString>Fervendo água não tratada.</Mizu_BoilRawWaterMulti.jobString>
+  <!-- EN: bottle snow -->
+  <Mizu_BottleSnow.label>garrafa de neve</Mizu_BottleSnow.label>
+  <!-- EN: bottle snow for preservation. -->
+  <Mizu_BottleSnow.description>armazenar neve em garrafas para conservação.</Mizu_BottleSnow.description>
+  <!-- EN: Bottling snow. -->
+  <Mizu_BottleSnow.jobString>Engarrafando neve.</Mizu_BottleSnow.jobString>
+  <!-- EN: bottle snow x5 -->
+  <Mizu_BottleSnowMulti.label>garrafa de neve x5</Mizu_BottleSnowMulti.label>
+  <!-- EN: bottle snow x5 for preservation. -->
+  <Mizu_BottleSnowMulti.description>5 garrafas de neve para conservação.</Mizu_BottleSnowMulti.description>
+  <Mizu_BottleSnowMulti.jobString>Engarrafando neve.</Mizu_BottleSnowMulti.jobString>
+  <!-- EN: desalinate seawater -->
+  <Mizu_DesalinateSeaWater.label>dessalinizar água do mar</Mizu_DesalinateSeaWater.label>
+  <!-- EN: desalinate seawater for converting to water. -->
+  <Mizu_DesalinateSeaWater.description>dessalinizar a água do mar para transformá-la em água potável.</Mizu_DesalinateSeaWater.description>
+  <!-- EN: Desalinating seawater. -->
+  <Mizu_DesalinateSeaWater.jobString>Dessalinização da água do mar.</Mizu_DesalinateSeaWater.jobString>
+  <!-- EN: desalinate seawater x5 -->
+  <Mizu_DesalinateSeaWaterMulti.label>dessalinizar água do mar x5</Mizu_DesalinateSeaWaterMulti.label>
+  <!-- EN: desalinate seawater x5 for converting to water. -->
+  <Mizu_DesalinateSeaWaterMulti.description>dessalinize água do mar x5 para convertê-la em água.</Mizu_DesalinateSeaWaterMulti.description>
+  <Mizu_DesalinateSeaWaterMulti.jobString>Dessalinização da água do mar.</Mizu_DesalinateSeaWaterMulti.jobString>
+  <!-- EN: draw water at this spot -->
+  <Mizu_DrawWater.label>retirar água neste local</Mizu_DrawWater.label>
+  <!-- EN: Draws water for drinking. the type of water depends on terrain. -->
+  <Mizu_DrawWater.description>Retira água para beber. O tipo de água depende do terreno.</Mizu_DrawWater.description>
+  <!-- EN: Drawing water. -->
+  <Mizu_DrawWater.jobString>Retirando água.</Mizu_DrawWater.jobString>
+  <!-- EN: draw water from water box -->
+  <Mizu_DrawWaterFromWaterBox.label>retirar água da caixa de água</Mizu_DrawWaterFromWaterBox.label>
+  <!-- EN: Draws water from water box for drinking -->
+  <Mizu_DrawWaterFromWaterBox.description>Retira água da caixa de água para beber</Mizu_DrawWaterFromWaterBox.description>
+  <!-- EN: Drawing water from water box. -->
+  <Mizu_DrawWaterFromWaterBox.jobString>Retirando água da caixa de água.</Mizu_DrawWaterFromWaterBox.jobString>
+  <!-- EN: draw water x5 from water box -->
+  <Mizu_DrawWaterFromWaterBoxMulti.label>retirar água x5 da caixa de água</Mizu_DrawWaterFromWaterBoxMulti.label>
+  <!-- EN: Draws water x5 from water box for drinking -->
+  <Mizu_DrawWaterFromWaterBoxMulti.description>Retira 5 unidades de água da caixa de água para beber</Mizu_DrawWaterFromWaterBoxMulti.description>
+  <Mizu_DrawWaterFromWaterBoxMulti.jobString>Retirando água da caixa de água.</Mizu_DrawWaterFromWaterBoxMulti.jobString>
+  <!-- EN: draw water from waterworks -->
+  <Mizu_DrawWaterFromWaterNet.label>retirar água da rede de abastecimento</Mizu_DrawWaterFromWaterNet.label>
+  <!-- EN: Draws water from waterworks for drinking -->
+  <Mizu_DrawWaterFromWaterNet.description>Retira água da rede de abastecimento para consumo</Mizu_DrawWaterFromWaterNet.description>
+  <!-- EN: Drawing water from waterworks. -->
+  <Mizu_DrawWaterFromWaterNet.jobString>Captação de água da rede de abastecimento.</Mizu_DrawWaterFromWaterNet.jobString>
+  <!-- EN: draw water x5 from waterworks -->
+  <Mizu_DrawWaterFromWaterNetMulti.label>retirar água x5 da estação de tratamento de água</Mizu_DrawWaterFromWaterNetMulti.label>
+  <!-- EN: Draws water x5 from waterworks for drinking -->
+  <Mizu_DrawWaterFromWaterNetMulti.description>Retira 5 unidades de água da rede de abastecimento para consumo</Mizu_DrawWaterFromWaterNetMulti.description>
+  <Mizu_DrawWaterFromWaterNetMulti.jobString>Captação de água da rede de abastecimento.</Mizu_DrawWaterFromWaterNetMulti.jobString>
+  <!-- EN: draw raw water from underground -->
+  <Mizu_DrawWaterFromWaterPool.label>extrair água bruta do subsolo</Mizu_DrawWaterFromWaterPool.label>
+  <!-- EN: Draws water from underground for drinking -->
+  <Mizu_DrawWaterFromWaterPool.description>Retira água do subsolo para consumo</Mizu_DrawWaterFromWaterPool.description>
+  <!-- EN: Drawing water from underground. -->
+  <Mizu_DrawWaterFromWaterPool.jobString>Captação de água do subsolo.</Mizu_DrawWaterFromWaterPool.jobString>
+  <!-- EN: draw water x5 from underground -->
+  <Mizu_DrawWaterFromWaterPoolMulti.label>retirar água x5 do subsolo</Mizu_DrawWaterFromWaterPoolMulti.label>
+  <!-- EN: Draws water x5 from underground for drinking -->
+  <Mizu_DrawWaterFromWaterPoolMulti.description>Retira 5 unidades de água do subsolo para consumo</Mizu_DrawWaterFromWaterPoolMulti.description>
+  <Mizu_DrawWaterFromWaterPoolMulti.jobString>Captação de água do subsolo.</Mizu_DrawWaterFromWaterPoolMulti.jobString>
+  <!-- EN: draw water x5 at this spot -->
+  <Mizu_DrawWaterMulti.label>retirar água 5 vezes neste local</Mizu_DrawWaterMulti.label>
+  <!-- EN: Draws water x5 for drinking. the type of water depends on terrain. -->
+  <Mizu_DrawWaterMulti.description>Retira 5 unidades de água para beber. O tipo de água depende do terreno.</Mizu_DrawWaterMulti.description>
+  <Mizu_DrawWaterMulti.jobString>Retirando água.</Mizu_DrawWaterMulti.jobString>
+  <!-- EN: harvest ice at this spot -->
+  <Mizu_HarvestIce.label>colete gelo neste local</Mizu_HarvestIce.label>
+  <!-- EN: Harvests ice. -->
+  <Mizu_HarvestIce.description>Colhe gelo.</Mizu_HarvestIce.description>
+  <!-- EN: Harvesting ice. -->
+  <Mizu_HarvestIce.jobString>Colheita de gelo.</Mizu_HarvestIce.jobString>
+  <!-- EN: harvest ice x5 at this spot -->
+  <Mizu_HarvestIceMulti.label>colete 5 unidades de gelo neste local</Mizu_HarvestIceMulti.label>
+  <!-- EN: Harvests ice x5. -->
+  <Mizu_HarvestIceMulti.description>Colhe gelo x5.</Mizu_HarvestIceMulti.description>
+  <Mizu_HarvestIceMulti.jobString>Colheita de gelo.</Mizu_HarvestIceMulti.jobString>
+  <!-- EN: make shaved ice -->
+  <Mizu_MakeShavedIce.label>fazer raspadinha</Mizu_MakeShavedIce.label>
+  <Mizu_MakeShavedIce.description>fazer raspadinha</Mizu_MakeShavedIce.description>
+  <!-- EN: Making shaved ice. -->
+  <Mizu_MakeShavedIce.jobString>Preparando raspadinha.</Mizu_MakeShavedIce.jobString>
+  <!-- EN: percolate mud water -->
+  <Mizu_PercolateMudWater.label>filtrar água com lama</Mizu_PercolateMudWater.label>
+  <!-- EN: percolate and boil mud water for converting to normal water -->
+  <Mizu_PercolateMudWater.description>filtrar e ferver água barrenta para transformá-la em água normal</Mizu_PercolateMudWater.description>
+  <!-- EN: Percolating mud water. -->
+  <Mizu_PercolateMudWater.jobString>Água de lama em filtração.</Mizu_PercolateMudWater.jobString>
+  <!-- EN: percolate mud water x5 -->
+  <Mizu_PercolateMudWaterMulti.label>filtrar água de lama x5</Mizu_PercolateMudWaterMulti.label>
+  <!-- EN: percolate and boil mud water x5 for converting to normal water -->
+  <Mizu_PercolateMudWaterMulti.description>filtrar e ferver água barrenta x5 para transformá-la em água normal</Mizu_PercolateMudWaterMulti.description>
+  <Mizu_PercolateMudWaterMulti.jobString>Água de lama em filtração.</Mizu_PercolateMudWaterMulti.jobString>
+  <!-- EN: pour water x5 -->
+  <Mizu_PourWater.label>despejar água x5</Mizu_PourWater.label>
+  <!-- EN: pour water x5 to water storing building. -->
+  <Mizu_PourWater.description>Despeje água x5 no prédio de armazenamento de água.</Mizu_PourWater.description>
+  <!-- EN: Pouring water. -->
+  <Mizu_PourWater.jobString>Derramando água.</Mizu_PourWater.jobString>
+  <!-- EN: pour water x25 -->
+  <Mizu_PourWaterMulti.label>derramar água x25</Mizu_PourWaterMulti.label>
+  <!-- EN: pour water x25 to water storing building. -->
+  <Mizu_PourWaterMulti.description>Despeje água x25 no prédio de armazenamento de água.</Mizu_PourWaterMulti.description>
+  <Mizu_PourWaterMulti.jobString>Derramando água.</Mizu_PourWaterMulti.jobString>
+  <!-- EN: filter water -->
+  <Mizu_PurifyWater.label>filtrar água</Mizu_PurifyWater.label>
+  <!-- EN: filter water by using charcoal to product clear water. -->
+  <Mizu_PurifyWater.description>Filtre a água usando carvão vegetal para obter água limpa.</Mizu_PurifyWater.description>
+  <!-- EN: Filtering water. -->
+  <Mizu_PurifyWater.jobString>Filtragem de água.</Mizu_PurifyWater.jobString>
+  <!-- EN: filter water x5 -->
+  <Mizu_PurifyWaterMulti.label>filtrar água x5</Mizu_PurifyWaterMulti.label>
+  <!-- EN: filter water x5 by using charcoal to product clear water. -->
+  <Mizu_PurifyWaterMulti.description>Filtre água x5 usando carvão vegetal para produzir água potável.</Mizu_PurifyWaterMulti.description>
+  <Mizu_PurifyWaterMulti.jobString>Filtragem de água.</Mizu_PurifyWaterMulti.jobString>
+</LanguageData>
